@@ -1,5 +1,6 @@
 # NIVELAMENTO-DIGITAL-
 Aqui tenho notas que fiz durante aulas sobre nivelamento digital 
+
 O MUNDO ESTÁ MUDANDO 
 migramos do físico para o mundo digital em diversas areas da nossa vida. É uma constando evolução. 
 
@@ -7,7 +8,7 @@ TECNOLOGIAS IMERSIVAS
 realidade virtual
 realidade aumentada
 realidade estendida e realidade mista 
- É integrar o físico atráves do mundo digital ou simulado.
+É integrar o físico atráves do mundo digital ou simulado.
 
 
 REDES SOCIAIS:
